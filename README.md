@@ -67,6 +67,36 @@ efficiency solution built with Microsoft Power Platform.</p>
 and notification system.</p>
 <a href="https://github.com/Rafaelofi/meeting-acknowledgement-portfolio">View Project →</a>
 
+<h2 align="center">📚 My Books & Professional Writing</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>AI, Robotics, and the Future of Human Life</h3>
+      <p>Exploring the influence of artificial intelligence and robotics on people, society, and the world ahead.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>My Experience and Advice for Becoming a Professional Customer Service Specialist</h3>
+      <p>Practical lessons in customer service, professional development, and leadership.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Workforce Management & Real-Time Analysis</h3>
+      <p>A practical guide to forecasting, workforce scheduling, SLA monitoring, and operational performance.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>The Morning Mindset Principle</h3>
+      <p>Exploring mental clarity, personal growth, adaptability, and purposeful daily habits.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://rafaelofi.github.io/rafael-bookshelf/">
+    <img src="https://img.shields.io/badge/Visit_My_Bookshelf-0078D4?style=for-the-badge&logo=readthedocs&logoColor=white" />
+  </a>
+</p>
 
 <h2 align="center">Connect With Me</h2>
 
